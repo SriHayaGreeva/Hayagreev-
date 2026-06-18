@@ -1,0 +1,6 @@
+{
+  "name": "HAYAGREEV",
+  "description": "Premium 50-30-20 budget tracker & automatic SMS transaction scanner designed for personalized financial management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

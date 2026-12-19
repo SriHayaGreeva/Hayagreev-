@@ -38,4 +38,4 @@ npm run lint    # type-check
 
 ## Owner
 
-Srinivasulu Duddu — Head of Information Systems, Westzone Group, Dubai.
+Srinivasulu Duddu — Head of Information Systems, UAE retail group, Dubai.

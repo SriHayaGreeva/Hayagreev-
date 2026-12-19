@@ -1,20 +1,41 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# HAYAGREEV — Personal Budget Tracker
 
-# Run and deploy your AI Studio app
+Personal budget tracker that uses Google Gemini to scan bank SMS messages and turn them into structured transactions, so spending is captured without manual entry.
 
-This contains everything you need to run your app locally.
+See [DOCUMENTATION.md](DOCUMENTATION.md) for business requirements, technical specifications, and system architecture.
 
-View your app in AI Studio: https://ai.studio/apps/18c75185-2c05-448a-a83a-1dc23263fc8d
+## Status
 
-## Run Locally
+Personal prototype, originally built in Google AI Studio.
 
-**Prerequisites:**  Node.js
+## Stack
 
+- React 19 + TypeScript + Vite
+- Tailwind CSS 4
+- Express server (`server.ts`)
+- Google Gemini (`@google/genai`) for SMS scanning
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Run locally
+
+Prerequisites: Node.js
+
+```bash
+npm install
+```
+
+Copy `.env.example` to `.env.local` and set your own key (never commit `.env.local` — it is gitignored):
+
+```
+GEMINI_API_KEY=your_key_here
+```
+
+```bash
+npm run dev     # run app + server locally
+npm run build   # production build
+npm start       # run production build
+npm run lint    # type-check
+```
+
+## Owner
+
+Srinivasulu Duddu — Head of Information Systems, Westzone Group, Dubai.
